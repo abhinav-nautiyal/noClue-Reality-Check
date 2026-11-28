@@ -29,7 +29,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 CANONICAL = "https://buildwithnoclue.dev/"
-PAGES = ["index.html", "programs.html", "partners.html", "apply.html"]
+PAGES = ["index.html", "programs.html", "partners.html", "apply.html", "kit.html"]
 
 # Words that must never show up in the published copy.
 BANNED_TEXT = [
@@ -192,8 +192,8 @@ def http_smoke(root, port, failures):
                     failures.append(f"{page}: local server returned no HTML")
             except Exception as e:  # noqa: BLE001
                 failures.append(f"{page}: local fetch failed ({e})")
-        for asset in ("assets/css/campaign.css", "assets/css/motion.css",
-                      "assets/js/site.js", "assets/js/motion.js",
+        for asset in ("assets/css/campaign.css", "assets/css/motion.css", "assets/css/kit.css",
+                      "assets/js/site.js", "assets/js/motion.js", "assets/js/kit.js",
                       "assets/img/brand/skyline.jpg", "assets/img/brand/noclue-black.png"):
             try:
                 with urllib.request.urlopen(f"{base}/{asset}", timeout=10) as r:

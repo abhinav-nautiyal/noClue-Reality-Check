@@ -3,7 +3,7 @@ const fs = require("fs");
 const path = require("path");
 
 const SITE = "/data/data/com.termux/files/home/noclue-site";
-const pages = ["index.html", "programs.html", "partners.html", "apply.html"];
+const pages = ["index.html", "programs.html", "partners.html", "apply.html", "kit.html"];
 const siteJs = fs.readFileSync(path.join(SITE, "assets/js/site.js"), "utf8");
 const motionJs = fs.readFileSync(path.join(SITE, "assets/js/motion.js"), "utf8");
 let failures = 0;
@@ -159,6 +159,19 @@ for (const page of pages) {
     const href = a.getAttribute("href") || "";
     if (href.includes("manifesto")) fail("dead link to the removed manifesto page: " + href);
   });
+
+  // Attendee kit page
+  if (page === "kit.html") {
+    const kitCanvas = doc.getElementById("kitCanvas");
+    if (!kitCanvas) fail("missing attendee card canvas");
+    if (!doc.getElementById("kitName")) fail("missing name field");
+    if (!doc.getElementById("kitDownload")) fail("missing download button");
+    if (!doc.getElementById("kitStatus")) fail("missing kit status region");
+    if (doc.querySelectorAll('input[name="city"]').length !== 3) fail("expected 3 city options");
+    if (doc.querySelectorAll('input[name="size"]').length !== 3) fail("expected 3 size options");
+    if (doc.querySelectorAll("[data-moment]").length !== 3) fail("expected 3 post templates");
+    if (doc.querySelectorAll(".kit-copy").length !== 3) fail("expected 3 copy buttons");
+  }
 
   const year = doc.querySelector("[data-year]");
   if (year && !/\d{4}/.test(year.textContent)) fail("footer year not set");

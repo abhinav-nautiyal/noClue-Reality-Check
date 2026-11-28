@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Attendee kit · Reality Check by noClue</title>
+<meta name="description" content="Make your Reality Check attendee card and the words for three posts. Pick a city, add your name and a photo, download the card in three sizes. Everything runs in your browser.">
+<link rel="canonical" href="https://buildwithnoclue.dev/kit.html">
+<meta name="theme-color" content="#f4f1e7">
+<meta name="apple-mobile-web-app-title" content="noClue">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="noClue">
+<meta property="og:title" content="Attendee kit · Reality Check by noClue">
+<meta property="og:description" content="Your attendee card and the words to go with it. Three sizes, three posts, nothing uploaded.">
+<meta property="og:url" content="https://buildwithnoclue.dev/kit.html">
+<meta property="og:image" content="https://buildwithnoclue.dev/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Attendee kit · Reality Check by noClue">
+<meta name="twitter:description" content="Your attendee card and the words to go with it. Three sizes, three posts, nothing uploaded.">
+<meta name="twitter:image" content="https://buildwithnoclue.dev/assets/img/og.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/campaign.css?v=15">
+<link rel="stylesheet" href="assets/css/motion.css?v=15">
+<link rel="stylesheet" href="assets/css/kit.css?v=15">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+<div class="pxfield" id="pxfield" aria-hidden="true"><canvas></canvas></div>
+<div class="scrollbar" id="scrollbar" aria-hidden="true"><span></span></div>
+<button class="totop" id="toTop" type="button" aria-label="Back to top" aria-hidden="true">&#8593;</button>
+
+
+<div class="utility">
+  <div class="wrap utility__in">
+    <span class="utility__side">Reality Check / 2026</span>
+    <span class="utility__mid">Less talk. More build.</span>
+    <span class="utility__side utility__side--r">Real people. Real progress.</span>
+  </div>
+</div>
+<header class="head" id="head">
+  <div class="wrap head__in">
+    <a class="brand" href="index.html" aria-label="noClue home"><img src="assets/img/brand/noclue-black.png" alt="noClue"></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html#premise">The premise</a>
+      <a href="programs.html">The series</a>
+      <a href="partners.html">Partners</a>
+      <a href="kit.html" aria-current="page">Attendee kit</a>
+    </nav>
+    <div class="head__actions">
+      <a class="btn btn--blue btn--sm" href="apply.html">Apply</a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__nav">
+    <a href="index.html#premise">The premise <span>01</span></a>
+    <a href="programs.html">The series <span>02</span></a>
+    <a href="partners.html">Partners <span>03</span></a>
+    <a href="apply.html">Apply <span>04</span></a>
+    <a href="kit.html">Attendee kit <span>05</span></a>
+  </div>
+  <div class="menu__foot">
+    <span>Delhi · Bangalore · Pune</span>
+    <a href="mailto:build.noclue@gmail.com">build.noclue@gmail.com</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="wrap">
+      <div class="page-hero__meta">
+        <span>Reality Check / Attendee kit</span>
+        <span>Delhi · Bangalore · Pune</span>
+      </div>
+      <h1 class="page-hero__title" id="page-title">Your card,<span class="serif">your post.</span></h1>
+      <div class="page-hero__foot">
+        <p class="page-hero__lede">If you are in the room, say so. Pick your city, add your name, and this page makes the card and the words for three posts. It all happens in your browser.</p>
+        <div class="page-hero__facts">
+          <span>Cities <b>03</b></span>
+          <span>Sizes <b>1:1 · 9:16 · 16:9</b></span>
+          <span>Your details <b>Never uploaded</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section kit" aria-labelledby="kit-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="section__label">The kit / 01</p>
+          <h2 class="h2" id="kit-title" data-split>Pick a room.<span class="serif">Make your card.</span></h2>
+        </div>
+        <p class="sec-head__lede">Three steps, no design software. The card is drawn at full size, and every line of post text is yours to edit before you copy it.</p>
+      </div>
+
+      <div class="kit__grid">
+        <div class="kit__controls">
+
+          <div class="kit-step">
+            <div class="kit-step__head">
+              <span class="kit-step__no">01</span>
+              <h3>Pick the room</h3>
+            </div>
+            <fieldset class="kit-city">
+              <legend class="sr-only">Pick a city</legend>
+              <label class="city-opt">
+                <input type="radio" name="city" value="delhi" checked>
+                <span class="city-opt__no">01</span>
+                <span class="city-opt__body">
+                  <b>Delhi</b>
+                  <span>29 Nov 2026 · Pilot to Product</span>
+                </span>
+                <i class="city-opt__dot" aria-hidden="true"></i>
+              </label>
+              <label class="city-opt">
+                <input type="radio" name="city" value="bangalore">
+                <span class="city-opt__no">02</span>
+                <span class="city-opt__body">
+                  <b>Bangalore</b>
+                  <span>6 Dec 2026 · Shipped Live</span>
+                </span>
+                <i class="city-opt__dot" aria-hidden="true"></i>
+              </label>
+              <label class="city-opt">
+                <input type="radio" name="city" value="pune">
+                <span class="city-opt__no">03</span>
+                <span class="city-opt__body">
+                  <b>Pune</b>
+                  <span>4 Dec 2026 · Breaking Point</span>
+                </span>
+                <i class="city-opt__dot" aria-hidden="true"></i>
+              </label>
+            </fieldset>
+          </div>
+
+          <div class="kit-step">
+            <div class="kit-step__head">
+              <span class="kit-step__no">02</span>
+              <h3>Add your details</h3>
+            </div>
+            <div class="kit-field">
+              <label for="kitName">Your name</label>
+              <input id="kitName" type="text" autocomplete="name" placeholder="e.g. Ananya Rao" maxlength="40">
+            </div>
+            <div class="kit-field">
+              <label for="kitRole">Role or company <span>optional</span></label>
+              <input id="kitRole" type="text" autocomplete="organization-title" placeholder="e.g. Product lead, Acme" maxlength="48">
+            </div>
+            <div class="kit-photo">
+              <span class="kit-photo__label">Photo <span>optional</span></span>
+              <div class="kit-photo__row">
+                <label class="kit-file" for="kitPhoto">Choose a photo</label>
+                <input class="sr-only" id="kitPhoto" type="file" accept="image/png,image/jpeg,image/webp">
+                <button class="kit-remove" id="kitPhotoRemove" type="button" hidden>Remove</button>
+              </div>
+              <p class="kit-hint" id="kitPhotoName">A headshot, or a photo of you on stage. Without one, the card uses the noClue panel.</p>
+              <div class="kit-crop" id="kitCropRow" hidden>
+                <span class="kit-crop__label">Focus</span>
+                <div class="kit-focus" role="group" aria-label="Photo focus point">
+                  <button type="button" data-focus="0,0" aria-label="Top left"></button>
+                  <button type="button" data-focus="0.5,0" aria-label="Top"></button>
+                  <button type="button" data-focus="1,0" aria-label="Top right"></button>
+                  <button type="button" data-focus="0,0.5" aria-label="Left"></button>
+                  <button type="button" data-focus="0.5,0.5" aria-label="Centre" aria-pressed="true"></button>
+                  <button type="button" data-focus="1,0.5" aria-label="Right"></button>
+                  <button type="button" data-focus="0,1" aria-label="Bottom left"></button>
+                  <button type="button" data-focus="0.5,1" aria-label="Bottom"></button>
+                  <button type="button" data-focus="1,1" aria-label="Bottom right"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="kit-step">
+            <div class="kit-step__head">
+              <span class="kit-step__no">03</span>
+              <h3>Take the words</h3>
+            </div>
+            <p class="kit-step__note">Three moments. Rewrite the middle in your own words, then copy. Keep the line breaks if you want them.</p>
+
+            <div class="kit-moment">
+              <div class="kit-moment__head">
+                <span>Before</span>
+                <button class="kit-copy" type="button" data-copy="before">Copy</button>
+              </div>
+              <textarea id="kitBefore" data-moment="before" rows="3" spellcheck="true" aria-label="Post text for before the event"></textarea>
+            </div>
+            <div class="kit-moment">
+              <div class="kit-moment__head">
+                <span>Day of</span>
+                <button class="kit-copy" type="button" data-copy="day">Copy</button>
+              </div>
+              <textarea id="kitDay" data-moment="day" rows="3" spellcheck="true" aria-label="Post text for the day of the event"></textarea>
+            </div>
+            <div class="kit-moment">
+              <div class="kit-moment__head">
+                <span>After</span>
+                <button class="kit-copy" type="button" data-copy="after">Copy</button>
+              </div>
+              <textarea id="kitAfter" data-moment="after" rows="3" spellcheck="true" aria-label="Post text for after the event"></textarea>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="kit__preview" aria-labelledby="kit-preview-title">
+          <div class="kit-preview__head">
+            <h2 id="kit-preview-title">Your card</h2>
+            <span id="kitDims">1080 × 1080</span>
+          </div>
+
+          <div class="kit-sizes" role="radiogroup" aria-label="Card size">
+            <label class="size-opt">
+              <input type="radio" name="size" value="square" checked>
+              <span>Feed <em>1:1</em></span>
+            </label>
+            <label class="size-opt">
+              <input type="radio" name="size" value="story">
+              <span>Story <em>9:16</em></span>
+            </label>
+            <label class="size-opt">
+              <input type="radio" name="size" value="wide">
+              <span>Wide <em>16:9</em></span>
+            </label>
+          </div>
+
+          <noscript>
+            <p class="kit-noscript">The card builder needs JavaScript. Turn it on, or write to <a href="mailto:build.noclue@gmail.com?subject=Reality%20Check%3A%20attendee%20card">build.noclue@gmail.com</a> and we will make the card for you.</p>
+          </noscript>
+
+          <div class="kit-stage" id="kitStage">
+            <canvas id="kitCanvas" width="1080" height="1080" role="img" aria-label="Attendee card preview"></canvas>
+          </div>
+
+          <div class="kit-actions">
+            <button class="btn kit-download" id="kitDownload" type="button">
+              <span>Download PNG</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2v9m0 0 3.5-3.5M8 11 4.5 7.5M2 13.5h12" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+            <button class="btn btn--line" id="kitDownloadAll" type="button">All three sizes</button>
+          </div>
+
+          <p class="kit-privacy">Drawn in your browser. Your photo and details are never uploaded, and nothing is stored on a server.</p>
+          <p class="kit-status" id="kitStatus" role="status" aria-live="polite"></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--bone" aria-labelledby="rules-title">
+    <div class="wrap">
+      <p class="section__label">House rules / 02</p>
+      <h2 class="h2" id="rules-title" data-split>Say it true.<span class="serif">Keep it yours.</span></h2>
+      <div class="kit-rules">
+        <div class="kit-rule" data-reveal>
+          <span>01</span>
+          <h3>Your photo, your call</h3>
+          <p>Use your own, or use none. The card is built to work either way, and the photo never leaves this device.</p>
+        </div>
+        <div class="kit-rule" data-reveal style="--d:.07s">
+          <span>02</span>
+          <h3>Don't redraw the mark</h3>
+          <p>The noClue wordmark stays as it is. No recolour, no stretch, no crop. If you need a different lockup, ask us.</p>
+        </div>
+        <div class="kit-rule" data-reveal style="--d:.14s">
+          <span>03</span>
+          <h3>Say what happened</h3>
+          <p>Your post, your words. No invented numbers, no claims we haven't made, no quotes you can't stand behind.</p>
+        </div>
+        <div class="kit-rule" data-reveal style="--d:.21s">
+          <span>04</span>
+          <h3>One person, one card</h3>
+          <p>This is an attendee card, not a company ad. Your role or company sits in one line. That's the limit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--bone section--tight">
+    <div class="wrap">
+      <div class="band__in">
+        <p class="band__text" data-split>Not in the room yet? <span class="serif">Apply first.</span></p>
+        <a class="btn btn--ink" href="apply.html">
+          <span>Apply for a city</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__top">
+        <div>
+          <a class="foot__brand" href="index.html" aria-label="noClue home"><img src="assets/img/brand/noclue-black.png" alt="noClue"></a>
+          <p class="foot__tag">A curated network for the people who have to make AI work in the real world.</p>
+        </div>
+        <div class="foot__col">
+          <h3>The series</h3>
+          <a href="programs.html#delhi">Delhi · Pilot to Product</a>
+          <a href="programs.html#bangalore">Bangalore · Shipped Live</a>
+          <a href="programs.html#pune">Pune · Breaking Point</a>
+        </div>
+        <div class="foot__col">
+          <h3>noClue</h3>
+          <a href="partners.html">Partners</a>
+          <a href="apply.html">Apply</a>
+          <a href="kit.html">Attendee kit</a>
+          <a href="mailto:build.noclue@gmail.com">build.noclue@gmail.com</a>
+        </div>
+      </div>
+      <div class="foot__bottom">
+          <button class="copy" id="copyLink" type="button"><i></i><span>Copy link</span></button>
+          <span class="sr-only" id="copyStatus" role="status" aria-live="polite"></span>
+        <span>© 2026 noClue. All rights reserved. Delhi · Bangalore · Pune · November and December 2026</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+<script src="assets/js/site.js?v=15" defer></script>
+<script src="assets/js/motion.js?v=15" defer></script>
+<script src="assets/js/kit.js?v=15" defer></script>
+</body>
+</html>
